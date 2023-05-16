@@ -1,0 +1,12 @@
+## WireFrames
+![Workspace page (3)](https://github.com/koreanpro22/Not-Taut/assets/117982645/62ee1f62-d531-4872-a228-8f3b85c77400)
+![Create workspace](https://github.com/koreanpro22/Not-Taut/assets/117982645/d2b629ce-7757-4497-87c0-58a26332c20e)
+![workspace modal](https://github.com/koreanpro22/Not-Taut/assets/117982645/cbeeb9c6-7b08-4127-9e4d-d62924b7ad78)
+![Threads page](https://github.com/koreanpro22/Not-Taut/assets/117982645/50c120da-1e1c-4af3-b2e4-d9fcef4aacdb)
+![All channels](https://github.com/koreanpro22/Not-Taut/assets/117982645/785b291f-df59-42ed-8c81-66f2897a6580)
+![Channels modal](https://github.com/koreanpro22/Not-Taut/assets/117982645/6df95310-e417-43b6-8259-db4beb138657)
+![channel messages](https://github.com/koreanpro22/Not-Taut/assets/117982645/4ead1e5d-e2c8-4c50-8555-87bdae029d3d)
+![Thread reply](https://github.com/koreanpro22/Not-Taut/assets/117982645/301c702d-8ac1-48d4-ab44-629164096911)
+![direct message modal](https://github.com/koreanpro22/Not-Taut/assets/117982645/6f960dc2-43a3-4086-8fd7-10474b596125)
+![profile button modal](https://github.com/koreanpro22/Not-Taut/assets/117982645/22f2f54b-3e7f-483d-b895-fc4f638916e3)
+![profile page](https://github.com/koreanpro22/Not-Taut/assets/117982645/29e9c4cd-6253-48d0-8a9f-397a03357986)
