@@ -1,5 +1,5 @@
 ## WireFrames
-![Workspace page (3)](https://github.com/koreanpro22/Not-Taut/assets/117982645/62ee1f62-d531-4872-a228-8f3b85c77400)
+![Workspace page](https://github.com/koreanpro22/Not-Taut/assets/117982645/62ee1f62-d531-4872-a228-8f3b85c77400)
 ![Create workspace](https://github.com/koreanpro22/Not-Taut/assets/117982645/d2b629ce-7757-4497-87c0-58a26332c20e)
 ![workspace modal](https://github.com/koreanpro22/Not-Taut/assets/117982645/cbeeb9c6-7b08-4127-9e4d-d62924b7ad78)
 ![Threads page](https://github.com/koreanpro22/Not-Taut/assets/117982645/50c120da-1e1c-4af3-b2e4-d9fcef4aacdb)
