@@ -1,1 +1,1 @@
-![capstone_db_schema](https://github.com/koreanpro22/Not-Taut/assets/117982645/951bdd01-152c-4e92-ae80-3c0683f43981)
+![image](https://github.com/koreanpro22/NotTaut/assets/117982645/2f8f10f1-4fb7-4bb7-b391-35da26036950)
