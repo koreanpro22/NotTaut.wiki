@@ -1,1 +1,1 @@
-![image](https://github.com/koreanpro22/NotTaut/assets/117982645/7683f635-9666-44d5-8402-ba39d7797c80)
+![image](https://github.com/koreanpro22/NotTaut/assets/117982645/e31e548d-f23d-46b7-9276-e5ad233614b8)
