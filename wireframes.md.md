@@ -11,3 +11,7 @@
 ![direct message modal](https://github.com/koreanpro22/NotTaut/assets/117982645/db5e0163-1056-4ab1-b031-4b500083fc9a)
 ![profile button modal](https://github.com/koreanpro22/NotTaut/assets/117982645/6ed50719-8353-4fbe-82fa-f0c2c93bafe4)
 ![profile page](https://github.com/koreanpro22/NotTaut/assets/117982645/8ffe2e25-c814-4ef7-b2ff-0f566e78e715)
+![landing page](https://github.com/koreanpro22/NotTaut/assets/117982645/b2a6b5f8-a015-4ade-8360-2854e848e117)
+![workspaces page](https://github.com/koreanpro22/NotTaut/assets/117982645/45b591e7-bc4b-422e-8fa8-fb279e11fcb1)
+![channel and messages](https://github.com/koreanpro22/NotTaut/assets/117982645/e42dea19-eec4-48d8-b5b6-45e05cdff455)
+
